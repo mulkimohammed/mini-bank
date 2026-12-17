@@ -5,6 +5,17 @@ print("2.Deposit Money")
 print("3.Withdraw Money")
 print("4.Exit")
 
+account={
+    "name":"Mulki",
+    "balance":5000,
+    "currency": "KES"
+
+}
+print(account["balance"])
+print(account["name"])
+print(account["currency"])
+print(account["balance"]+500)
+
 choice= input("Choose an option:       ")
 match choice:
     case "1":
