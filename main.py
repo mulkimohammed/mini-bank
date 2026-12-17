@@ -1,7 +1,8 @@
 account={
     "name":"Mulki",
     "balance":5000,
-    "currency": "KES"
+    "currency": "KES",
+    "pin":"Hellow123"
 
 }
 print(account["balance"])
@@ -22,13 +23,28 @@ print("4.Exit")
 choice= input("Choose an option:       ")
 match choice:
     case "1":
-        print("Checking Balance...")
+        password=input("Enter your pin")
+
+        if password== account["pin"]:
+            print("Checking Balance...")
+        else:
+            print("Try again!")
 
     case "2":
-        print("Depositing Money...")
+        while True:
+            amount=float(input("Enter deposit amount..."))
+            account["balance"]= account["balance"] + amount
+            
+            print(account["balance"])
 
     case "3":
-        print("Withdrawng Money...")
+        amount = float(input("Enter withdrawal amount!"))
+
+        if amount <= account["balance"]:
+            account["balance"] -= amount
+            print("Wthdrawal successfull!")
+        else:
+            print("Insufficient Funds!")
 
     case "4":
         print("Thank you for using our mini-bank!")
