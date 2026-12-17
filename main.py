@@ -1,10 +1,3 @@
-print("======Mini-Bank======")
-
-print("1.Check Balance")
-print("2.Deposit Money")
-print("3.Withdraw Money")
-print("4.Exit")
-
 account={
     "name":"Mulki",
     "balance":5000,
@@ -15,6 +8,16 @@ print(account["balance"])
 print(account["name"])
 print(account["currency"])
 print(account["balance"]+500)
+
+
+print("======Mini-Bank======")
+
+print("1.Check Balance")
+print("2.Deposit Money")
+print("3.Withdraw Money")
+print("4.Exit")
+
+
 
 choice= input("Choose an option:       ")
 match choice:
