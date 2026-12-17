@@ -31,10 +31,14 @@ match choice:
             print("Try again!")
 
     case "2":
-        while True:
-            amount=float(input("Enter deposit amount..."))
-            account["balance"]= account["balance"] + amount
-            
+            amount=float(input("Enter deposit amount!"))
+
+            if amount>0:
+                account["balance"]=account["balance"]+amount
+                print("Deposit successful!")
+            else:
+                print("Insuficient funds!")
+    
             print(account["balance"])
 
     case "3":
